@@ -1,0 +1,1 @@
+This project is about demostrating the understanding of CSS styling
