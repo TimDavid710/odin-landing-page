@@ -3,7 +3,7 @@
 *{
   box-sizing: border-box;
 }
-
+/* This is to allow the landing page use Roboto font */
 @font-face {
   font-family: 'Roboto';
   src: url('../fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
@@ -19,9 +19,89 @@
 }
 
 body {
+  margin: 0;
   font-family: 'Roboto', sans-serif;
   min-height: 100vh;
   width: 100%;
   display: flex;
   flex-direction: column;
+}
+/* defines flex layout */
+.header,
+.header-1,
+.header-2,
+.logo,
+.link,
+.header-2-left{
+  display: flex;
+}
+
+.header{
+  padding: 8px 10% 0 10%;
+  flex-direction: column;
+  width: 100%;
+  height: 500px;
+  background-color: #1F2937;
+}
+.header-1{
+  margin: 0 0 50px 0;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo{
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.logo-text, 
+.header-2-h1,
+.header-2-btn{
+  color: #F9FAF8;
+}
+
+.logo-text{
+  font-size: 24px;
+}
+.header-2{
+  justify-content: space-between;
+  align-items: center;
+}
+.header-2-left{
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 500px;
+  height: 300px;
+}
+
+.header-2-btn{
+  margin: 20px 0 0 0;
+  font-size: 14px;
+  text-align: center;
+  background-color: #3882F6;
+  width: 80px;
+  height: 24px;
+  border: none;
+  border-radius: 5px;
+}
+
+.header-2-h1{
+  font-size: 48px;
+  font-weight: 900;
+  margin: 0;
+}
+.link{
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+a, .header-2-h4{
+  color: #E5E7EB;
+  font-size: 18px;
+}
+.header-2-h4{
+  margin: 0;
+}
+a{
+  text-decoration: none;
 }
