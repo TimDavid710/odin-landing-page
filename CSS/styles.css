@@ -1,38 +1,27 @@
-body{
-    height: 1912px;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
+/*Photo by Stephen Leonardi: https://www.pexels.com/photo/camping-under-the-milky-way-in-desert-landscape-38247075/*/
+/* Bear Photo by Ylanite_NietjuhArt: https://pixabay.com/users/ylanite_nietjuhart-30460544/*/
+*{
+  box-sizing: border-box;
 }
 
-body,.section-1,
-.section-2,.section-3,
-.section-4{
-    width: 600px;
-}
-.section-1,
-.section-2,.section-3,
-.section-4{
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
 }
 
-.section-1{
-    height: ;
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
 }
 
-.item-container {
-  height: 140px;
-  padding: 16px;
-  background: plum;
-  border: 4px solid indigo;
+body {
+  font-family: 'Roboto', sans-serif;
+  min-height: 100vh;
+  width: 100%;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-}
-
-.item {
-  width: 60px;
-  height: 60px;
-  border: 4px solid darkslategray;
-  background: skyblue;
+  flex-direction: column;
 }
