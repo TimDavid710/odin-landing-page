@@ -16,7 +16,11 @@
 /* To make page scroll smoothly to the desired part of the page after clicking menu link */
 html {
   scroll-behavior: smooth;
-  scroll-margin-top: 500px; /* Usually the height of the header container */
+}
+#header-link-1,
+#header-link-2,
+#header-link-3 {
+  scroll-margin-top: 24px;
 }
 *{
   box-sizing: border-box;
